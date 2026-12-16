@@ -1,0 +1,6 @@
+{
+  "name": "YT Music Stream 2026",
+  "description": "Mobile-responsive YouTube Music style streaming player featuring Pakistani trending, Indian trending, Instagram viral reels, and 2026 releases across all genres with infinite scroll, instant popup playback, and saved likes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
